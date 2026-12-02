@@ -89,7 +89,7 @@ f'''<div class="c dk bg-cream">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#8a5a00">법인 대표님 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">허○○ 대표님</div><div class="say">직영 매장을<br>딸 회사에 <span class="mk">입점계약</span>으로<br>넘겨도 되나요?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">중소기업이 아니면<br><span class="hl">증여세</span> 대상일<br>수 있어요!</div></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-doc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#8a5a00">요건은? →</div>
 {FT(2, False)}</div>''',
 # 3 목록
@@ -114,7 +114,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">첫해 이익 3억 · 지분 100% (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">3년 치 미리 과세</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>이익 − 법인세 상당</small><b style="color:#1b5fa8">2.6억</b></div><div class="op">×</div><div class="bx"><small>3년 치</small><b style="color:#ff5c8a">3</b></div></div>
 <div class="total" style="top:610px"><small>증여의제이익</small><b>7억 8천만 원</b><span>2년 뒤 실제 이익으로 정산</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 제공 법인은 중견기업<br>· 법인세 상당액 4천만 원</div>
 {FT(5, True, '상증법 제45조의4①')}</div>''',
 # 6 정산

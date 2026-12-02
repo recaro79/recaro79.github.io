@@ -90,7 +90,7 @@ f'''<div class="c bg-night">{HD()}
 <div class="bokeh" style="left:90px;top:220px;width:120px;height:120px;background:#9fc4ff;opacity:.3"></div>
 <div class="bokeh" style="left:860px;top:260px;width:90px;height:90px;background:#ffe3b0;opacity:.35"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">세금을 적게 신고했다면</div><div class="t">빨리 고칠수록<br>가산세 90% 감면</div><div class="series">양도세 절세 series 17편</div></div>
 {FT(1, False)}</div>''',
@@ -116,7 +116,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">수정신고하면<br>납부지연가산세도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">90% 깎아 준다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 감면은 <b style="font-weight:900">과소신고가산세</b>만.<br>납부지연은 하루 10만분의 22씩 붙어요.</div>
 {FT(4, True, '국세기본법 제47조의4·제48조')}</div>''',
 # 5 계산

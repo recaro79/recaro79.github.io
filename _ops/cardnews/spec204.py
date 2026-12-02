@@ -82,7 +82,7 @@ f'''<div class="c bg-lilac">{HD()}
 <div class="bokeh" style="left:90px;top:200px;width:120px;height:120px;background:#c9b8ff;opacity:.35"></div>
 <div class="bokeh" style="left:860px;top:250px;width:90px;height:90px;background:#ffe3b0;opacity:.35"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-piggy-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-piggy-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">대출 잡힌 땅을 증여할 때</div><div class="t">기준시가로<br>신고하면 될까요?</div><div class="series">증여세 절세 series 6편</div></div>
 {FT(1, False)}</div>''',
@@ -116,7 +116,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">성인 자녀에게 토지 증여 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">평가액이 바뀌면</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>기준시가</small><b style="color:#2fa36b">2억</b></div><div class="op">vs</div><div class="bx"><small>근저당 채권액</small><b style="color:#ff5c8a">3억</b></div></div>
 <div class="total" style="top:610px"><small>증여세 산출세액</small><b>2천만 → 4천만</b><span>큰 금액(3억 원)으로 평가</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 대출은 부모가 계속 상환<br>· 시가 없음, 공제 5천만 원</div>
 {FT(5, True, '상증법 제66조·제53조·제56조')}</div>''',
 # 6 확인

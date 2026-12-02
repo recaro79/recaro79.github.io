@@ -100,7 +100,7 @@ f'''<div class="c dk bg-mint">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#0f5a4c">집 파실 분들이 묻는 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">최○○ 님</div><div class="say">근생빌라는<br>서류상 <span class="mk">상가</span>니까<br>저는 1주택이죠?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">세입자가 살면<br><span class="hl">주택</span>으로 봐서<br>2주택이에요!</div></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-doc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#0f5a4c">기준은? →</div>
 {FT(2, False)}</div>''',
 # 3 목록
@@ -125,7 +125,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">아파트 9억 원 양도 · 10년 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">근생빌라 한 칸 차이</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>1주택이면</small><b style="color:#2fa36b">0원</b></div><div class="op">vs</div><div class="bx"><small>2주택이면</small><b style="color:#ff5c8a">1.33억</b></div></div>
 <div class="total" style="top:610px"><small>지방소득세 포함 시</small><b>약 1억 4,637만</b><span>양도차익 5억 원, 장기보유 공제 20%</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 조정대상지역 아님(중과 없음)<br>· 다른 비과세 특례 없음</div>
 {FT(5, True, '소득세법 제55조①·제95조②')}</div>''',
 # 6 주의

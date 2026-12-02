@@ -109,7 +109,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">대표님께 주는 이자는<br>이율이 높아도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">전부 비용이다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-calc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! <b style="font-weight:900">시가를 넘는 이자</b>는<br>부당행위로 비용에서 빠질 수 있어요.</div>
 {FT(4, True, '법인세법 시행령 제88조①7·③')}</div>''',
 # 5 계산
@@ -117,7 +117,7 @@ f'''<div class="c dk bg-lilac">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#5b2f7a">가수금 3억 원 · 1년 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">이율별 비교</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>연 4.6%</small><b style="color:#2fa36b">1,380만</b></div><div class="op">vs</div><div class="bx"><small>연 10%</small><b style="color:#ff5c8a">3,000만</b></div></div>
 <div class="total" style="top:610px"><small>연 10%일 때 비용 불인정</small><b>1,620만 원</b><span>시가(4.6%) 초과분</span></div>
-<img class="ch" src="ch/worry-magnify.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-magnify.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 외부 차입금 없음(4.6% 시가)<br>· 잔액 1년 내내 3억 원</div>
 {FT(5, True, '법인세법 시행령 제89조③, 시행규칙 제43조')}</div>''',
 # 6 확인

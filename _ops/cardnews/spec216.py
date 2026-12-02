@@ -112,7 +112,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">만기에 낸 돈보다 많이<br>돌려주는 저축성 보험도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">공제된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 만기환급금이 납입보험료<br><b style="font-weight:900">이하</b>인 보장성 보험만 돼요.</div>
 {FT(4, True, '소득세법 제59조의4①')}</div>''',
 # 5 타일

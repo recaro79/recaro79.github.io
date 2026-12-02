@@ -91,7 +91,7 @@ f'''<div class="c dk bg-mint">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#0f5a4c">상장 준비 대표님 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">서○○ 대표님</div><div class="say">상장 전에 주면<br>증여세가<br><span class="mk">훨씬 적죠</span>?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">5년 안 상장되면<br><span class="hl">오른 이익</span>까지<br>정산해요!</div></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-calc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#0f5a4c">요건은? →</div>
 {FT(2, False)}</div>''',
 # 3 목록
@@ -116,7 +116,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">10만 주 증여 · 3년 뒤 코스닥 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">1주당 이익</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>상장 3개월 후</small><b style="color:#ff5c8a">4만 원</b></div><div class="op">−</div><div class="bx"><small>증여가+실질증가</small><b style="color:#1b5fa8">1.5만 원</b></div></div>
 <div class="total" style="top:610px"><small>추가 증여세</small><b>약 10억 4천만 원</b><span>상장 이익 25억 원을 더해 정산</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 당초 증여 10억 원, 성인 자녀<br>· 신고세액공제 반영 전</div>
 {FT(5, True, '상증법 제41조의3④·제56조')}</div>''',
 # 6 확인

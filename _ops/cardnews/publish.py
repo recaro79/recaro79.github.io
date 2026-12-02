@@ -45,6 +45,7 @@ tpl = open(R + '/_ops/cardnews/' + S.get('TEMPLATE', 'template2.html'), encoding
 style = tpl.split('<body>')[0]
 slides = ''.join(f'<div id="s{i+1}" style="display:block">{c}</div>' for i, c in enumerate(S['CARDS']))
 ch = R + f'/_ops/cardnews/c{NUM}.html'
+slides = slides.replace('ch/worry-', 'ch/wow-')  # 2026-12-02 기원님: 인상 쓴(worry) 표정 대신 놀람(wow)
 open(ch, 'w', encoding='utf-8').write(style + '<body>' + slides + '</body></html>')
 tmp = '/tmp/claude-0/-home-claude/64b84952-0c61-56e3-bb91-956bc6441653/scratchpad/cn'
 os.makedirs(tmp, exist_ok=True)

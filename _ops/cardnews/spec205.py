@@ -99,7 +99,7 @@ f'''<div class="c dk bg-mint">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#0f5a4c">법인 대표님들의 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">윤○○ 님</div><div class="say">건물 말고<br><span class="mk">법인 주식</span>을 넘기면<br>세금이 적죠?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">부동산 법인이면<br><span class="hl">부동산 세율</span>로<br>과세돼요!</div></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-doc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#0f5a4c">요건은? →</div>
 {FT(2, False)}</div>''',
 # 3 목록
@@ -124,7 +124,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">주식 60%를 30억 원에 양도 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">양도차익 27억 원</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>주식 세율</small><b style="color:#2fa36b">6.59억</b></div><div class="op">vs</div><div class="bx"><small>기타자산</small><b style="color:#ff5c8a">11.48억</b></div></div>
 <div class="total" style="top:610px"><small>늘어나는 양도세</small><b>약 4억 8,856만</b><span>20~25% 대신 기본세율 6~45%</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 비사업용 토지 과다 법인 아님<br>· 지방소득세 별도</div>
 {FT(5, True, '소득세법 제104조①1호·11호')}</div>''',
 # 6 확인

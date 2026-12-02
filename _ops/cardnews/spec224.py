@@ -94,7 +94,7 @@ f'''<div class="c dk bg-lilac">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#5b2f7a">상가 주인의 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">오○○ 님</div><div class="say">세입자가 나가서<br><span class="mk">폐업 신고</span>만<br>하면 되죠?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">환급받은 건물이면<br><span class="hl">부가세</span>를<br>내셔야 해요!</div></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-calc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#5b2f7a">얼마나요? →</div>
 {FT(2, False)}</div>''',
 # 3 계산식(목록)
@@ -111,7 +111,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">건물을 팔지 않고<br>갖고 있으면<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">부가세는 없다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 폐업하면 <b style="font-weight:900">자기에게 공급</b>한<br>것으로 보아 부가세를 매겨요.</div>
 {FT(4, True, '부가가치세법 제10조⑥')}</div>''',
 # 5 계산
@@ -119,7 +119,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">건물 5억 · 2021년 취득 → 2026년 폐업</div><div class="h1" style="font-size:62px;margin-top:6px">폐업 부가세</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>취득가액</small><b style="color:#16213e">5억</b></div><div class="op">×</div><div class="bx"><small>1 − 5%×11</small><b style="color:#e0463c">45%</b></div></div>
 <div class="total" style="top:610px"><small>공급가액 2.25억 × 10%</small><b>2,250만 원</b><span>세입자 없어도 내는 부가세</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정 (가상 사례)</b><br>· 일반과세자, 건물분만<br>· 경과 과세기간 11</div>
 {FT(5, True, '부가가치세법 시행령 제66조②⑤')}</div>''',
 # 6 확인

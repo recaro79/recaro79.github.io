@@ -117,7 +117,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">중학생 아이의<br>영어·수학 학원비도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">교육비 공제된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-doc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 학원비는 취학 전 아동과<br><b style="font-weight:900">초등 1·2학년 예체능</b>만 돼요.</div>
 {FT(4, True, '소득세법 제59조의4③1호')}</div>''',
 # 5 계산

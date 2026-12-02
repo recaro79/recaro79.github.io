@@ -114,7 +114,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">어업용 토지 감면은<br>금액 제한 없이<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">전액 감면된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-calc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 다른 감면과 합쳐<br><b style="font-weight:900">연 1억 원·5년 2억 원</b> 한도예요.</div>
 {FT(4, True, '조특법 제133조①')}</div>''',
 # 5 계산

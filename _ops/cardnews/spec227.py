@@ -124,7 +124,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">산을 산 날부터<br>경영 기간을<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">무조건 센다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! <b style="font-weight:900">산림경영계획인가</b>를<br>받은 날부터 직접 경영한 기간이에요.</div>
 {FT(4, True, '조특법 시행령 제66조의4③')}</div>''',
 # 5 목록(요건)

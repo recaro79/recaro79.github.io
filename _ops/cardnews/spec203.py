@@ -100,7 +100,7 @@ f'''<div class="c dk bg-mint">{HD()}
 <div class="abs kick" style="left:60px;top:150px;font-size:40px;font-weight:900;color:#0f5a4c">대표님들이 묻는 질문</div>
 <div class="bub" style="left:60px;top:240px;width:820px"><div class="who">대표님</div><div class="say">빠뜨린 매출,<br>걸리면 <span class="mk">법인세만</span><br>더 내면 되죠?</div></div>
 <div class="bub r" style="right:60px;top:690px;width:660px"><div class="who">남기원 세무사</div><div class="say" style="font-size:44px">대표님 <span class="hl">상여</span>로<br>소득세까지<br>나와요!</div></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:10px;top:700px;width:380px">
+<img class="ch" src="ch/wow-calc.svg" style="left:10px;top:700px;width:380px">
 <div class="abs" style="right:60px;top:1140px;font-size:36px;font-weight:900;color:#0f5a4c">왜 그럴까요? →</div>
 {FT(2, False)}</div>''',
 # 3 목록
@@ -117,7 +117,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">조사 통지를 받은 뒤<br>돈을 돌려놓으면<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">상여 처분이 없다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 조사 통지 <b style="font-weight:900">전에</b><br>회수·수정신고해야 사내유보예요.</div>
 {FT(4, True, '법인세법 시행령 제106조④')}</div>''',
 # 5 타일

@@ -113,7 +113,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">장애인 가족은<br>소득이 많아도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">기본공제가 된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 나이 제한만 없어요.<br>소득 <b style="font-weight:900">100만 원 이하</b> 요건은 그대로예요.</div>
 {FT(4, True, '소득세법 제50조①3호')}</div>''',
 # 5 타일

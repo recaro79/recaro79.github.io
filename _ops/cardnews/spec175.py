@@ -101,7 +101,7 @@ f'''<div class="c bg-forest">{HD()}
 <div class="bokeh" style="left:90px;top:200px;width:120px;height:120px;background:#bff0c8;opacity:.3"></div>
 <div class="bokeh" style="left:860px;top:250px;width:90px;height:90px;background:#ffe3b0;opacity:.35"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">대표님 가족 급여</div><div class="t">법인 비용으로<br>다 인정될까?</div><div class="series">법인세 절세 series 1편</div></div>
 {FT(1, False)}</div>''',
@@ -156,7 +156,7 @@ f'''<div class="c bg-navy">{HD()}
 <img class="ch" src="ch/smile-wave.svg" style="left:360px;top:320px;width:360px">
 <div class="end-box" style="top:740px">
  <div class="me"><img src="profile.jpg"><div><small>지점대표세무사</small><b>남기원</b><span>세무법인 인성 · 세무 경력 20년</span></div></div>
- <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램·Threads @namsemu</p></div></div>
+ <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램 @recaro79</p></div></div>
 </div>
 {FT(7)}</div>''',
 ]

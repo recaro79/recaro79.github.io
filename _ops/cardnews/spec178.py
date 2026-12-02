@@ -95,7 +95,7 @@ f'''<div class="c bg-sunset">{HD()}
 <div class="bokeh" style="left:80px;top:190px;width:120px;height:120px;background:#ffd08a;opacity:.35"></div>
 <div class="bokeh" style="left:860px;top:240px;width:90px;height:90px;background:#ffe3b0;opacity:.4"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">한 달에 여러 번 받은 증여</div><div class="t">한 번에 모아서<br>신고해도 될까?</div><div class="series">증여세 절세 series 1편</div></div>
 {FT(1, False)}</div>''',
@@ -148,7 +148,7 @@ f'''<div class="c bg-navy">{HD()}
 <img class="ch" src="ch/smile-wave.svg" style="left:360px;top:320px;width:360px">
 <div class="end-box" style="top:740px">
  <div class="me"><img src="profile.jpg"><div><small>지점대표세무사</small><b>남기원</b><span>세무법인 인성 · 세무 경력 20년</span></div></div>
- <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램·Threads @namsemu</p></div></div>
+ <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램 @recaro79</p></div></div>
 </div>
 {FT(7)}</div>''',
 ]

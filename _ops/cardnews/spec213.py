@@ -105,7 +105,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">해지환급금이 더 커도<br>현재가치로만<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">평가하면 된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 해지 시 받을 <b style="font-weight:900">일시금이</b><br><b style="font-weight:900">더 크면</b> 그 금액으로 평가해요.</div>
 {FT(4, True, '상증법 시행령 제62조 단서')}</div>''',
 # 5 계산

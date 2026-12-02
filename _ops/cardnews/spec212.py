@@ -115,7 +115,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">1억 원에 산 땅 3억 원에 양도 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">조정금 1천만 원</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>착각한 세금</small><b style="color:#2fa36b">3,024만</b></div><div class="op">vs</div><div class="bx"><small>실제 세금</small><b style="color:#ff5c8a">3,269만</b></div></div>
 <div class="total" style="top:610px"><small>적게 신고하면 추징</small><b>245만 원 + 가산세</b><span>조정금은 취득가액에 넣지 않아요</span></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 16년 보유, 장기보유 공제 30%<br>· 비사업용 토지 아님</div>
 {FT(5, True, '소득세법 제55조①·제95조②·제97조①')}</div>''',
 # 6 확인

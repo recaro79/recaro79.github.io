@@ -93,7 +93,7 @@ f'''<div class="c bg-navy">{HD()}
 <div class="bokeh" style="left:90px;top:220px;width:120px;height:120px;background:#9fc4ff;opacity:.3"></div>
 <div class="bokeh" style="left:860px;top:260px;width:90px;height:90px;background:#ffe3b0;opacity:.35"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-doc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-doc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">법인 명의로 사 둔 땅</div><div class="t">놀리면 관리비<br>비용 불인정</div><div class="series">법인세 절세 series 7편</div></div>
 {FT(1, False)}</div>''',
@@ -110,7 +110,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">대표님 집 거실에 둔<br>골동품 관리비도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">회사 비용이다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-none.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-none.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 사무실·복도 등에 늘 두는<br><b style="font-weight:900">장식용만</b> 업무무관자산에서 빠져요.</div>
 {FT(3, True, '법인세법 시행령 제49조①')}</div>''',
 # 4 숫자 타일(목록)
@@ -127,7 +127,7 @@ f'''<div class="c dk bg-sky">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">유지비·수선비 3천만 원 (가상 사례)</div><div class="h1" style="font-size:62px;margin-top:6px">법인세 비교</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>비용 인정 시</small><b style="color:#2fa36b">1,980만</b></div><div class="op">vs</div><div class="bx"><small>손금불산입</small><b style="color:#ff5c8a">2,420만</b></div></div>
 <div class="total" style="top:610px"><small>늘어나는 세금(지방세 포함)</small><b>440만 원</b><span>과세표준 1.8억 → 2.1억</span></div>
-<img class="ch" src="ch/worry-calc.svg" style="right:20px;top:880px;width:330px">
+<img class="ch" src="ch/wow-calc.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e"><b style="color:#e0463c">가정</b><br>· 2026년 개시 사업연도 세율<br>· 이자 손금불산입·공제 없음</div>
 {FT(5, True, '법인세법 제27조·제55조')}</div>''',
 # 6 목록

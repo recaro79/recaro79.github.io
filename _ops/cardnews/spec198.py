@@ -91,7 +91,7 @@ f'''<div class="c bg-night">{HD()}
 <div class="bokeh" style="left:80px;top:190px;width:120px;height:120px;background:#8fb0ff;opacity:.3"></div>
 <div class="bokeh" style="left:860px;top:240px;width:90px;height:90px;background:#ffe3b0;opacity:.35"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-doc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-doc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">회사가 낸 과태료·가산세</div><div class="t">비용으로<br>인정될까요?</div><div class="series">법인세 절세 series 4편</div></div>
 {FT(1, False)}</div>''',

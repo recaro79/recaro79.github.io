@@ -152,7 +152,7 @@ f'''<div class="c bg-navy">{HD()}
 <img class="ch" src="ch/smile-wave.svg" style="left:360px;top:320px;width:360px">
 <div class="end-box" style="top:740px">
  <div class="me"><img src="profile.jpg"><div><small>지점대표세무사</small><b>남기원</b><span>세무법인 인성 · 세무 경력 20년</span></div></div>
- <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램·Threads @namsemu</p></div></div>
+ <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램 @recaro79</p></div></div>
 </div>
 {FT(7)}</div>''',
 ]

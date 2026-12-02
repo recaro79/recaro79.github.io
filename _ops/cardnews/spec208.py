@@ -113,7 +113,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">청약통장에 넣기만 하면<br>무주택 확인서는<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">안 내도 된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-doc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 다음 해 <b style="font-weight:900">2월 말까지</b><br>은행에 무주택 확인서를 내야 해요.</div>
 {FT(4, True, '조특법 제87조④1호')}</div>''',
 # 5 계산
@@ -127,7 +127,7 @@ f'''<div class="c dk bg-sky">{HD()}
 # 6 추징
 f'''<div class="c bg-pink">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#fff3c4">이럴 땐 돌려내야 해요</div><div style="font-size:100px;font-weight:900;letter-spacing:-4px;line-height:1.1;text-shadow:0 8px 20px rgba(120,0,40,.35)">추징 6%</div></div>
-<img class="ch" src="ch/worry-calc-sweat.svg" style="right:30px;top:120px;width:360px">
+<img class="ch" src="ch/wow-calc-sweat.svg" style="right:30px;top:120px;width:360px">
 <div class="rows" style="top:520px">
  <div class="row"><div class="ic" style="background:#ff5c8a">①</div><div class="tx">가입 <span style="color:#e83e6f">5년 안에</span> 해지</div></div>
  <div class="row"><div class="ic" style="background:#ff9a3c">②</div><div class="tx"><span style="color:#e8761e">국민주택규모 초과</span> 당첨</div></div>

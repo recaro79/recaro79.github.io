@@ -114,7 +114,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">축사를 팔고 3년 뒤<br>다시 축산을 해도<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">감면은 유지된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-doc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-doc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 양도 후 <b style="font-weight:900">5년 안에</b> 축산업을<br>다시 하면 감면세액을 추징해요.</div>
 {FT(4, True, '조특법 제69조의2②')}</div>''',
 # 5 계산

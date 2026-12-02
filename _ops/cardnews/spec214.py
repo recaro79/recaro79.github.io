@@ -80,7 +80,7 @@ f'''<div class="c bg-orange">{HD()}
 <div class="bokeh" style="left:90px;top:200px;width:120px;height:120px;background:#ffe3b0;opacity:.35"></div>
 <div class="bokeh" style="left:860px;top:250px;width:90px;height:90px;background:#fff;opacity:.3"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-doc-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-doc-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">결산 때 쌓은 퇴직급여충당금</div><div class="t">비용으로<br>인정될까요?</div><div class="series">법인세 절세 series 6편</div></div>
 {FT(1, False)}</div>''',
@@ -107,7 +107,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">임원 DC형 부담금은<br>얼마를 내든 퇴직 때까지<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">모두 비용으로 끝?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-magnify.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-magnify.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 퇴직 때 <b style="font-weight:900">임원 퇴직금 한도</b>로<br>정산해 초과분은 다시 빼요.</div>
 {FT(4, True, '법인세법 시행령 제44조의2③')}</div>''',
 # 5 계산

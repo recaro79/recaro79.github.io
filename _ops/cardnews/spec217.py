@@ -106,7 +106,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">상속세를 신고한 뒤<br>1년 안에만 신탁하면<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">혜택을 받는다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-calc.svg" style="left:470px;top:580px;width:480px">
+<img class="ch" src="ch/wow-calc.svg" style="left:470px;top:580px;width:480px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 원칙적으로 상속세<br><b style="font-weight:900">신고기한까지</b> 신탁해야 해요.</div>
 {FT(4, True, '상증법 시행령 제14조②')}</div>''',
 # 5 계산

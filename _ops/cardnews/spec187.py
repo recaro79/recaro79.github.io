@@ -87,7 +87,7 @@ f'''<div class="c bg-sunset">{HD()}
 <div class="bokeh" style="left:80px;top:190px;width:120px;height:120px;background:#ffd08a;opacity:.35"></div>
 <div class="bokeh" style="left:860px;top:240px;width:90px;height:90px;background:#ffe3b0;opacity:.4"></div>
 <div class="cv-glow"></div>
-<img class="ch" src="ch/worry-piggy-sweat.svg" style="left:250px;top:150px;width:580px">
+<img class="ch" src="ch/wow-piggy-sweat.svg" style="left:250px;top:150px;width:580px">
 <div class="cv-shade"></div>
 <div class="cv-txt"><div class="kick">혼인·출산 증여공제 1억 원</div><div class="t">이런 경우도<br>될까요?</div><div class="series">증여세 절세 series 2편</div></div>
 {FT(1, False)}</div>''',
@@ -115,7 +115,7 @@ f'''<div class="c dk bg-yellow">{HD()}
 <div class="abs" style="left:60px;top:150px"><span class="badge">O X 퀴즈</span></div>
 <div class="abs" style="left:60px;right:60px;top:240px;font-size:62px;font-weight:900;line-height:1.3;letter-spacing:-2px">출생한 아기가 안타깝게<br>세상을 떠난 뒤에는<br><span style="background:linear-gradient(transparent 60%,#fff 60%)">출산 공제가 안 된다?</span></div>
 <div class="ox x" style="left:60px;top:600px"></div>
-<img class="ch" src="ch/worry-none.svg" style="left:430px;top:560px;width:540px">
+<img class="ch" src="ch/wow-none.svg" style="left:430px;top:560px;width:540px">
 <div class="note" style="top:1000px">정답은 <b class="hl" style="font-weight:900">X</b>! 출생일부터 2년 안이면 <b style="font-weight:900">그 뒤에 받아도</b><br>출산 공제가 적용돼요(서면-2025-법규재산-0456).</div>
 {FT(4, True, '국세청 해석')}</div>''',
 # 5 계산식 (비교)
@@ -143,7 +143,7 @@ f'''<div class="c bg-navy">{HD()}
 <img class="ch" src="ch/smile-wave.svg" style="left:360px;top:320px;width:360px">
 <div class="end-box" style="top:740px">
  <div class="me"><img src="profile.jpg"><div><small>지점대표세무사</small><b>남기원</b><span>세무법인 인성 · 세무 경력 20년</span></div></div>
- <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램·Threads @namsemu</p></div></div>
+ <div class="ct"><img src="qr.png"><div><div class="tel">010-7741-4822</div><p>카카오톡 상담: QR을 찍어 주세요<br>평일 09:00~18:00 · recaro79.github.io<br>인스타그램 @recaro79</p></div></div>
 </div>
 {FT(7)}</div>''',
 ]
