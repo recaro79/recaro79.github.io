@@ -33,7 +33,7 @@ def render(spec_path, preview=False):
         assert len(vo) == len(scenes), "VO 개수는 장면 수와 같아야 합니다"
         LEAD, TAIL = S.get("VO_LEAD", 0.35), S.get("VO_TAIL", 0.55)
         for k, txt in enumerate(vo):
-            y = voice.say(txt, sid=S.get("VOICE", 8), speed=S.get("VO_SPEED", 1.15)) if txt else np.zeros(1)
+            y = voice.say(txt, sid=S.get("VOICE", 6), speed=S.get("VO_SPEED", 1.15)) if txt else np.zeros(1)
             clips.append(y)
             need = LEAD + len(y) / voice.SR + TAIL if txt else 0
             if need > scenes[k][0]:

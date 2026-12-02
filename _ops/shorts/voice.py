@@ -1,7 +1,7 @@
 # 쇼츠 내레이션(AI 음성) — Supertonic 3 (sherpa-onnx, 오프라인·한국어). 기원님 본인 목소리가 아닌 AI 내레이터 음성입니다.
 # 모델 받기: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2
 #   → 압축을 풀어 _ops/shorts/tts/ 아래에 둡니다(저장소에는 올리지 않음). pip install sherpa-onnx soundfile
-# 화자 번호(sid): 0~4 여성, 5~9 남성. 기본 8(밝은 남성).
+# 화자 번호(sid): 0~4 여성, 5~9 남성. 기본 6(낮고 차분한 남성, 2026-12-03 기원님 선택).
 import os, numpy as np
 D = os.path.dirname(os.path.abspath(__file__))
 M = os.environ.get("SHORTS_TTS_DIR", os.path.join(D, "tts", "sherpa-onnx-supertonic-3-tts-int8-2026-05-11")) + "/"
@@ -19,7 +19,7 @@ def _load():
         _tts = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(supertonic=c, num_threads=2, provider="cpu")))
     return _tts
 
-def say(text, sid=8, speed=1.15, steps=16):
+def say(text, sid=6, speed=1.15, steps=16):
     import sherpa_onnx
     g = sherpa_onnx.GenerationConfig(); g.sid = sid; g.num_steps = steps; g.speed = speed; g.extra["lang"] = "ko"
     a = _load().generate(text, g)
