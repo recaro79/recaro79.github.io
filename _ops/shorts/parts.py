@@ -36,16 +36,17 @@ def tiles(kick, title, items, foot="", bg="bg-navy"):
     html = f"""<div class="abs" style="left:56px;right:56px;top:190px"><div class="kick hl up" style="{d(.05)}">{kick}</div><div class="title up" style="font-size:88px;margin-top:10px;{d(.2)}">{title}</div></div>{h}{f}"""
     return (t + 2.0, bg, html, [])
 
-def ox(q, ans, note, char, bg="bg-yellow dk"):
+def ox(q, ans, note, char, bg="bg-yellow dk", reveal=2.0):
+    # reveal: 정답(O·X)이 나오는 시각(초). 내레이션 버전은 질문을 다 읽은 뒤로 늦춥니다.
     mark = ('<svg width="240" height="240" viewBox="0 0 100 100"><path d="M18 18 L82 82 M82 18 L18 82" stroke="#ef3f3f" stroke-width="16" stroke-linecap="round"/></svg>' if ans == "X"
             else '<svg width="240" height="240" viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="none" stroke="#2f7bff" stroke-width="14"/></svg>')
     html = f"""
 <div class="abs pop" style="left:56px;top:200px;background:#16213e;color:#ffd84a;font-size:44px;font-weight:900;padding:12px 34px;border-radius:50px;{d(.05)}">O X 퀴즈</div>
 <div class="abs up" style="left:56px;right:56px;top:320px;font-size:78px;font-weight:900;line-height:1.3;letter-spacing:-2px;{d(.3)}">{q}</div>
 <img class="ch" src="ch/{char}.svg" style="left:380px;top:720px;width:640px">
-<div class="abs st" style="left:60px;top:780px;width:400px;height:400px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(120,80,0,.3);display:flex;align-items:center;justify-content:center;{d(2.0)}">{mark}</div>
-<div class="note up" style="top:1290px;{d(2.7)}">정답은 <span class="hl">{ans}!</span><br>{note}</div>"""
-    return (6.0, bg, html, [2.0])
+<div class="abs st" style="left:60px;top:780px;width:400px;height:400px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(120,80,0,.3);display:flex;align-items:center;justify-content:center;{d(reveal)}">{mark}</div>
+<div class="note up" style="top:1290px;{d(reveal+0.7)}">정답은 <span class="hl">{ans}!</span><br>{note}</div>"""
+    return (max(6.0, reveal + 4.0), bg, html, [reveal])
 
 def big(kick, bigtxt, sub, rows, note, char, bg="bg-pink", kc="#fff3c4"):
     # rows: [(아이콘글자, 색, 내용html)]
