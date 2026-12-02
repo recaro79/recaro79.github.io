@@ -11,6 +11,8 @@ def head(ver='2026 Ver.'):
     return f'<div class="ver">{ver}</div><div class="brand"><img src="mark.png"><div class="bt"><div>세무법인 인성</div><div class="bn">남기원 세무사</div></div></div>'
 
 def page(cls, inner, start, total, ver='2026 Ver.'):
+    # 2026-12-02 기원님: '걱정(worry, 인상 쓴)' 표정은 쓰지 않고 '놀람(wow)' 표정으로 대신합니다.
+    inner = inner.replace("ch/worry-", "ch/wow-")
     bar = f'<div class="top"><i id="bar" style="width:{start/total*100:.2f}%"></i></div>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="sc {cls}">{bar}{head(ver)}{inner}</div><script>window.T0={start};window.TT={total};</script></body></html>"""
