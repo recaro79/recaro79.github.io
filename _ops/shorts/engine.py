@@ -8,7 +8,7 @@ W, H, FPS = 1080, 1920, 30
 D = os.path.dirname(os.path.abspath(__file__))
 
 def head(ver='2026 Ver.'):
-    return f'<div class="ver">{ver}</div><div class="brand"><img src="mark.png">세무법인 인성</div>'
+    return f'<div class="ver">{ver}</div><div class="brand"><img src="mark.png"><div class="bt"><div>세무법인 인성</div><div class="bn">남기원 세무사</div></div></div>'
 
 def page(cls, inner, start, total, ver='2026 Ver.'):
     bar = f'<div class="top"><i id="bar" style="width:{start/total*100:.2f}%"></i></div>'
