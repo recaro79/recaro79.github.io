@@ -1,5 +1,61 @@
 [
  {
+  "id": "015",
+  "cat": "종합소득세",
+  "title": "12월 31일 전에! 연금저축·IRP로 세금 돌려받기",
+  "basis": "소득세법 제59조의3",
+  "date": "2026-12-09",
+  "col": "/column/152-pension-account-tax-credit.html"
+ },
+ {
+  "id": "016",
+  "cat": "상속세",
+  "title": "10년 전 증여, 상속세에 다시 합산? 사전증여 10년·5년",
+  "basis": "상속세 및 증여세법 제13조·제24조·제28조",
+  "date": "2026-12-09",
+  "col": "/column/15-prior-gift-inheritance-addition.html"
+ },
+ {
+  "id": "017",
+  "cat": "양도소득세",
+  "title": "산 지 1년도 안 돼 판 집, 양도세 70%? 보유기간별 세율",
+  "basis": "소득세법 제55조·제104조",
+  "date": "2026-12-09",
+  "col": "/column/79-short-term-transfer-tax-rate.html"
+ },
+ {
+  "id": "018",
+  "cat": "증여세",
+  "title": "증여했다가 돌려받으면? 반환 타이밍 3+3개월",
+  "basis": "상속세 및 증여세법 제4조제4항·제68조",
+  "date": "2026-12-09",
+  "col": "/column/25-gift-tax-deadline-return.html"
+ },
+ {
+  "id": "019",
+  "cat": "상속세",
+  "title": "예금·주식을 남기셨다면 상속세 최대 2억 더 공제",
+  "basis": "상속세 및 증여세법 제22조, 시행령 제19조",
+  "date": "2026-12-09",
+  "col": "/column/17-financial-asset-deduction.html"
+ },
+ {
+  "id": "020",
+  "cat": "양도소득세",
+  "title": "양도세 신고, 5월까지 기다려도? 예정신고 2개월",
+  "basis": "소득세법 제98조·제105조·제110조, 시행령 제162조, 국세기본법 제47조의2",
+  "date": "2026-12-09",
+  "col": "/column/50-capital-gains-preliminary-return.html"
+ },
+ {
+  "id": "021",
+  "cat": "상속세",
+  "title": "돌아가시기 전 찾은 예금, 쓴 곳 모르면 상속세? 처분재산 추정",
+  "basis": "상속세 및 증여세법 제15조, 시행령 제11조",
+  "date": "2026-12-09",
+  "col": "/column/189-pre-death-withdrawal-presumed-inheritance.html"
+ },
+ {
   "id": "008",
   "cat": "종합부동산세",
   "title": "종부세 고지서, 한 번에 다 낼까? 12월 15일 납부·분납",
