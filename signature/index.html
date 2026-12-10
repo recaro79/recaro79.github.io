@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>메일 서명(전자명함) | 세무법인 인성</title>
+<style>
+body{margin:0;background:#f4f1ea;font-family:"Malgun Gothic","맑은 고딕",sans-serif;color:#0f2448}
+.w{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:20px;margin:0 0 6px}
+p.s{margin:0 0 16px;color:#55606f;font-size:14px;line-height:1.6}
+.box{background:#fff;border:1px solid #e6dfcf;border-radius:12px;padding:18px;margin-bottom:14px}
+.copy{display:block;width:100%;border:0;border-radius:12px;background:#0f2448;color:#fff;font-size:17px;font-weight:800;padding:15px;cursor:pointer;margin-bottom:6px;font-family:inherit}
+.ok{min-height:22px;text-align:center;color:#1a7f37;font-weight:700;font-size:14px;margin-bottom:12px}
+h2{font-size:16px;margin:0 0 8px}
+ol{margin:0;padding-left:20px;font-size:14px;line-height:1.8;color:#2b3547}
+</style>
+</head>
+<body>
+<div class="w">
+  <h1>메일 서명 (전자명함)</h1>
+  <p class="s">아래 "서명 복사하기"를 누른 뒤, 사용하는 메일의 <b>서명 설정</b>에 붙여넣으시면 메일을 보낼 때마다 전자명함이 자동으로 아래에 붙습니다.</p>
+  <button class="copy" id="cp" type="button">📋 서명 복사하기</button>
+  <div class="ok" id="ok"></div>
+
+  <div class="box" id="preview">
+<!--SIG-START-->
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:'Malgun Gothic','맑은 고딕',Arial,sans-serif;color:#0f2448;">
+ <tr><td style="padding:14px 0 0 0;border-top:2px solid #c9a961;">&nbsp;</td></tr>
+ <tr><td style="font-size:20px;font-weight:bold;letter-spacing:4px;color:#0f2448;padding:0 0 2px 0;">남 기 원</td></tr>
+ <tr><td style="font-size:13px;color:#a27b3a;font-weight:bold;padding:0 0 10px 0;">지점대표세무사 &nbsp;|&nbsp; 세무법인 인성</td></tr>
+ <tr><td style="font-size:13px;line-height:1.8;color:#2b3547;padding:0 0 12px 0;">
+   T. <a href="tel:01077414822" style="color:#2b3547;text-decoration:none;">010-7741-4822</a> &nbsp;·&nbsp; F. 051-861-9995<br>
+   E. <a href="mailto:recaro798@gmail.com" style="color:#2b3547;text-decoration:none;">recaro798@gmail.com</a><br>
+   부산광역시 연제구 월드컵대로 153 연희빌딩 3층
+ </td></tr>
+ <tr><td style="padding:0 0 10px 0;">
+   <a href="https://recaro79.github.io/card/" target="_blank" style="display:inline-block;background:#c9a961;color:#0f2448;text-decoration:none;font-size:14px;font-weight:bold;padding:9px 16px;border-radius:6px;margin:0 6px 6px 0;">📇 전자명함 보기</a>
+   <a href="https://recaro79.github.io/" target="_blank" style="display:inline-block;background:#0f2448;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;padding:9px 16px;border-radius:6px;margin:0 6px 6px 0;">🏠 홈페이지</a>
+   <a href="https://pf.kakao.com/_wdZNX/chat" target="_blank" style="display:inline-block;background:#fee500;color:#191919;text-decoration:none;font-size:14px;font-weight:bold;padding:9px 16px;border-radius:6px;margin:0 0 6px 0;">💬 카카오톡 상담</a>
+ </td></tr>
+ <tr><td style="font-size:12px;color:#55606f;">
+   <a href="https://www.instagram.com/recaro79/" target="_blank" style="color:#55606f;text-decoration:none;">Instagram @recaro79</a> &nbsp;·&nbsp;
+   <a href="https://www.threads.com/@namsemus" target="_blank" style="color:#55606f;text-decoration:none;">Threads @namsemus</a>
+ </td></tr>
+</table>
+<!--SIG-END-->
+  </div>
+
+  <div class="box">
+    <h2>메일별 붙여넣는 곳</h2>
+    <ol>
+      <li><b>Gmail</b>: 설정(톱니바퀴) → 모든 설정 보기 → 일반 → 서명 → 새로 만들기 → 입력칸에 붙여넣기 → 저장</li>
+      <li><b>다음(Daum) 메일</b>: 메일 화면의 설정 → 환경설정 → 서명 → 서명 추가 → 붙여넣기 → 저장</li>
+      <li><b>네이버 메일</b>: 메일 화면 아래쪽 환경설정 → 서명 → 서명 추가 → 붙여넣기 → 저장</li>
+    </ol>
+  </div>
+</div>
+<script>
+document.getElementById('cp').addEventListener('click', function(){
+  var el = document.getElementById('preview'), ok = document.getElementById('ok');
+  var range = document.createRange(); range.selectNodeContents(el);
+  var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+  var done = false;
+  try { done = document.execCommand('copy'); } catch(e) {}
+  sel.removeAllRanges();
+  ok.textContent = done ? '복사했습니다. 메일 서명 설정에 붙여넣기(Ctrl+V) 하세요.' : '복사가 안 되면 아래 서명을 직접 드래그해서 복사해 주세요.';
+});
+</script>
+</body>
+</html>
