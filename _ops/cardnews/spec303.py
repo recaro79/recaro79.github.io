@@ -60,6 +60,7 @@ BODY = '''<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <li>☐ 신고와 함께 세금도 <b>바로 납부</b>했다(납부지연가산세는 하루 단위로 늘어납니다).</li>
 <li>☐ 장부·증빙을 정리해 <b>필요경비와 공제</b>를 빠짐없이 넣었다(<a href="/column/283-business-income-tax-calculation-steps.html">칼럼 283</a>).</li>
 <li>☐ 환급받을 세금이 있다면 기한 후 신고로 <b>환급</b>도 받을 수 있다는 점을 확인했다.</li>
+<li>☐ 가산세 전체 구조(<a href="/column/257-tax-penalty-basics-nonfiling-underreporting.html">칼럼 257</a>)와 적게 신고했을 때의 수정신고 감면(<a href="/column/222-amended-return-penalty-reduction.html">칼럼 222</a>)도 함께 확인했다.</li>
 </ul>
 <p>신고를 놓쳤을 때 가장 좋은 방법은 "지금 바로" 신고하는 것입니다. 자료가 정리되지 않았더라도 편하게 연락 주시면 빠르게 도와드리겠습니다.</p>
 

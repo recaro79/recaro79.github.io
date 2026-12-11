@@ -45,7 +45,7 @@ BODY = '''<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <tr><td>전송 기한 후 확정신고기한까지 <b>늦게 전송</b></td><td>0.3%</td><td>30,000원</td></tr>
 <tr><td>확정신고기한까지 <b>전송하지 않음</b></td><td>0.5%</td><td>50,000원</td></tr>
 </table></div>
-<p class="small">※ 부가가치세법 제60조②1~4호. python으로 계산·검산했습니다. 세금계산서 수정 발급은 <a href="/column/288-amended-tax-invoice-reasons-dates.html">칼럼 288</a>을 참고하세요.</p>
+<p class="small">※ 부가가치세법 제60조②1~4호. python으로 계산·검산했습니다. 세금계산서 발급 시기와 지연 발급은 <a href="/column/246-tax-invoice-late-issuance-penalty.html">칼럼 246</a>, 수정 발급은 <a href="/column/288-amended-tax-invoice-reasons-dates.html">칼럼 288</a>을 참고하세요.</p>
 
 <h2>3. 전자 발급 세액공제(소규모 사업자)</h2>
 <div class="tbl"><table>
