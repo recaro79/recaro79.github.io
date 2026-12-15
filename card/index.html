@@ -77,15 +77,6 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .st::before,.st::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .st::after{background:linear-gradient(90deg,var(--gold),transparent)}
 
-/* 연락처 */
-.ct{background:#fff;border:1px solid var(--line);border-radius:18px}
-.ct div{display:flex;align-items:center;gap:10px;padding:13px 14px}
-.ct div+div{border-top:1px solid #f1e9d8}
-.ct dt{flex:none;width:58px;font-size:12px;color:var(--mute)}
-.ct dd{flex:1;min-width:0;font-size:15px;font-weight:700;color:var(--navy);word-break:break-all}
-.ct dd a{display:block}
-.cp{flex:none;border:1px solid #e6d3a6;background:#fbf4e4;color:var(--gold-d);font:700 11.5px "Noto Sans KR",sans-serif;padding:4px 10px;border-radius:20px;cursor:pointer}
-
 /* 사무실 */
 .of{display:grid;gap:10px}
 .of div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
@@ -219,22 +210,13 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
     <a class="b l w2" href="/card/qr/">🔳 QR 명함 이미지 보기</a>
   </div>
 
-  <h2 class="st fx" id="contact">연락처</h2>
-  <dl class="ct fx">
-    <div><dt>휴대폰</dt><dd><a href="tel:01077414822">010-7741-4822</a></dd><button class="cp" data-c="010-7741-4822">복사</button></div>
-    <div><dt>이메일</dt><dd><a href="mailto:recaro798@gmail.com">recaro798@gmail.com</a></dd><button class="cp" data-c="recaro798@gmail.com">복사</button></div>
-    <div><dt>팩스</dt><dd>051-861-9995</dd><button class="cp" data-c="051-861-9995">복사</button></div>
-    <div><dt>홈페이지</dt><dd><a href="/">recaro79.github.io</a></dd><button class="cp" data-c="https://recaro79.github.io">복사</button></div>
-    <div><dt>상담 시간</dt><dd>평일 09:00 ~ 18:00</dd></div>
-  </dl>
-
   <h2 class="st fx" id="office">찾아오시는 길</h2>
   <div class="of fx">
     <div><b>연제지점</b><p>부산광역시 연제구 월드컵대로 153<br>연희빌딩 3층</p>
       <nav><a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%8C%80%EB%A1%9C%20153" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%8C%80%EB%A1%9C%20153" target="_blank" rel="noopener">카카오맵</a></nav></div>
     <div><b>서부산지점</b><p>부산광역시 서구 구덕로 201</p>
       <nav><a href="https://naver.me/5imi23DV" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%20%EC%84%9C%EA%B5%AC%20%EA%B5%AC%EB%8D%95%EB%A1%9C%20201" target="_blank" rel="noopener">카카오맵</a></nav></div>
-    <p class="hr">방문 상담은 전화·카톡으로 미리 예약해 주세요.</p>
+    <p class="hr">상담 시간 평일 09:00~18:00<br>방문 상담은 전화·카톡으로 미리 예약해 주세요.</p>
   </div>
 
   <section class="end fx">
