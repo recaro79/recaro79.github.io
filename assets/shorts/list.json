@@ -1,5 +1,61 @@
 [
  {
+  "id": "022",
+  "cat": "증여세",
+  "title": "대출 낀 집, 빚까지 넘기면 증여세가 줄까? 부담부증여",
+  "basis": "상속세 및 증여세법 제47조, 소득세법 제88조",
+  "date": "2026-12-16",
+  "col": "/column/09-burdened-gift.html"
+ },
+ {
+  "id": "023",
+  "cat": "상속세",
+  "title": "장례비도 상속세에서 빠져요! 최대 1,500만 원 공제",
+  "basis": "상속세 및 증여세법 제14조, 시행령 제9조",
+  "date": "2026-12-16",
+  "col": "/column/48-funeral-debt-deduction.html"
+ },
+ {
+  "id": "024",
+  "cat": "양도소득세",
+  "title": "이 영수증 있으면 양도세 줄어요! 필요경비 챙기기",
+  "basis": "소득세법 제97조, 시행령 제163조",
+  "date": "2026-12-16",
+  "col": "/column/39-capital-gains-necessary-expenses.html"
+ },
+ {
+  "id": "025",
+  "cat": "부가가치세",
+  "title": "부가세 확정신고 1월 25일까지! 누가 몇 달 치?",
+  "basis": "부가가치세법 제5조·제48조·제49조·제67조·제69조",
+  "date": "2026-12-16",
+  "col": "/column/272-vat-second-half-final-return-2027.html"
+ },
+ {
+  "id": "026",
+  "cat": "증여세",
+  "title": "아버지 5천, 어머니 5천 따로 받으면 0원? 증여 10년 합산",
+  "basis": "상속세 및 증여세법 제47조제2항·제53조",
+  "date": "2026-12-16",
+  "col": "/column/03-gift-deduction-10year-rule.html"
+ },
+ {
+  "id": "027",
+  "cat": "상속세",
+  "title": "상속세 목돈이 없다면? 최대 10년 나눠 내는 연부연납",
+  "basis": "상속세 및 증여세법 제71조·제72조, 시행령 제68조",
+  "date": "2026-12-16",
+  "col": "/column/24-inheritance-tax-installment.html"
+ },
+ {
+  "id": "028",
+  "cat": "양도소득세",
+  "title": "8년 농사지은 땅, 양도세 100% 감면! 한도는?",
+  "basis": "조세특례제한법 제69조·제133조, 시행령 제66조",
+  "date": "2026-12-16",
+  "col": "/column/26-farmland-8year-exemption.html"
+ },
+ {
   "id": "015",
   "cat": "종합소득세",
   "title": "12월 31일 전에! 연금저축·IRP로 세금 돌려받기",
