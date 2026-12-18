@@ -278,5 +278,13 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 })();
 </script>
 <script src="/assets/vcf.js?v=1" defer></script>
+<script>/* 새 버전 자동 반영(아이폰 캐시 대비) */
+(function(){try{var cur=Date.parse(document.lastModified);if(!cur||!window.fetch)return;
+var u=new URL(location.href);if(u.searchParams.has('r')){u.searchParams.delete('r');history.replaceState(null,'',u.pathname+u.search+u.hash);}
+fetch(location.pathname+'?t='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(res){
+var lm=Date.parse(res.headers.get('last-modified')||'');if(!lm||lm<=cur+1000)return;
+var k='af'+location.pathname+lm;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){return;}
+location.replace(location.pathname+'?r='+lm+location.hash);}).catch(function(){});}catch(e){}})();
+</script>
 </body>
 </html>
