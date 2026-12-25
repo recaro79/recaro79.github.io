@@ -33,6 +33,7 @@ BODY = """<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <tr><td>자기주식 증여</td><td>자기주식 불균등 처분은 증자 규정, 불균등 취득은 감자 규정 준용(취득은 대금지급일이 증여일)</td><td><a href="/column/347-treasury-stock-uneven-gift-tax-2027.html">칼럼 347</a></td></tr>
 <tr><td>자기주식 취득 시 주주 과세</td><td>회사가 주주 주식을 사들이면 차익은 <b>배당소득(의제배당)</b></td><td><a href="/column/346-treasury-stock-deemed-dividend-2027.html">칼럼 346</a></td></tr>
 <tr><td>코인(가상자산)</td><td>상속·증여세 조사 때 가상자산사업자에 일괄 조회</td><td><a href="/column/349-crypto-inheritance-gift-bulk-inquiry-2027.html">칼럼 349</a></td></tr>
+<tr><td>자녀 투자 계좌</td><td>18세 미만 우리아이자립 펀드 전용계좌 신설 — 이자·배당 비과세, 부모 납입 연 200만 원 한도(증여공제와 함께 관리)</td><td><a href="/column/363-children-self-reliance-fund-account-2027.html">칼럼 363</a></td></tr>
 <tr><td>비과세 교육비</td><td>"피부양자의 생활비(교육비 포함)"로 조문 명확화</td><td><a href="/column/35-tax-free-living-expenses-gift.html">칼럼 35</a></td></tr>
 </table></div>
 
