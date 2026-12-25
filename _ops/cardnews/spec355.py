@@ -35,6 +35,7 @@ BODY = """<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <tr><td>등록 임대주택 1채 임대소득</td><td>소득세 감면 1호 75%→50%, 30%→20% (2027년 소득분)</td><td><a href="/column/345-small-rental-house-reduction-one-unit-2027.html">칼럼 345</a></td></tr>
 <tr><td>종부세(2027년 6월 1일 기준)</td><td>1세대 1주택 실거주 공제 <b>14억 원</b>(비거주 12억), 부부 공동명의 실거주 9억·비거주 6억 원, 장기보유 공제 → 거주기간 공제</td><td><a href="/column/328-comprehensive-real-estate-tax-2027-residence.html">칼럼 328</a></td></tr>
 <tr><td>수도권 집 팔고 지방 이주</td><td>수도권 1주택 1세대가 2027~2028년 양도 후 6개월 안 이주: 60세 이상 50%(2028년 30%), 지방 주택 취득·이주 25%(15%)</td><td><a href="/column/361-capital-area-house-sale-relocation-reduction-2027.html">칼럼 361</a></td></tr>
+<tr><td>공공주택 현물보상분양권</td><td>요건을 갖추면 조합원입주권으로 보아 1세대1주택 비과세·장기보유 공제</td><td><a href="/column/365-public-housing-in-kind-compensation-right-2027.html">칼럼 365</a></td></tr>
 <tr><td>지방 세컨드홈 특례</td><td>2029년 말 취득분까지 연장, 대상 지역 추가</td><td><a href="/column/330-second-home-special-extended-2029.html">칼럼 330</a></td></tr>
 </table></div>
 
