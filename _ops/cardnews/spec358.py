@@ -37,6 +37,7 @@ BODY = """<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <tr><td>신용카드 등 발행세액공제·의제매입</td><td>1.3%·연 1천만 원 2027년 말까지, 음식점 개인 과표 2억 원 이하 9/109 2028년 말까지</td><td><a href="/column/331-vat-card-credit-deemed-input-extended.html">칼럼 331</a></td></tr>
 <tr><td>현금영수증 의무발행업종</td><td>보육시설 운영업(인가 어린이집 제외)·그 외 기타 숙박업 추가</td><td><a href="/column/321-cash-receipt-mandatory-industries-2027.html">칼럼 321</a></td></tr>
 <tr><td>자기주식</td><td>회사가 주주 주식을 사면 차익은 의제배당, 법인 처분손익은 자본거래, 불균등 거래는 증여세</td><td><a href="/column/346-treasury-stock-deemed-dividend-2027.html">칼럼 346</a>·<a href="/column/347-treasury-stock-uneven-gift-tax-2027.html">347</a></td></tr>
+<tr><td>추계신고 시 감면 배제</td><td>장부 없이 추계로 신고하면 창업중소기업 감면 등 세액감면 배제(2027년 이후 개시 과세연도)</td><td><a href="/column/368-estimated-filing-startup-reduction-denied-2027.html">칼럼 368</a></td></tr>
 <tr><td>성실신고 확인비용 공제</td><td>부정행위 과다신고도 전액 추징 대상</td><td><a href="/column/06-faithful-return-confirmation.html">칼럼 06</a></td></tr>
 <tr><td>출산지원금</td><td>직원 임신 중 지급분도 비과세</td><td><a href="/column/350-childbirth-support-pregnancy-tax-free-2027.html">칼럼 350</a></td></tr>
 </table></div>
