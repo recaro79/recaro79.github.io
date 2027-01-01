@@ -44,15 +44,15 @@ BODY = """<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <p class="small">※ 유예기간은 "최초로 그 사유가 발생한" 과세연도부터 계산합니다. 규모 확대(매출 초과)가 처음이라는 점이 핵심입니다.</p>
 
 <h2>3. 유예를 받으면 이런 차이가 있습니다 (가상 사례)</h2>
-<p>과세표준 10억 원 구간(세율 19%)인 법인이 한 해 기업업무추진비(접대비)를 5천만 원 쓰는 경우, 기본한도만 비교한 것입니다.</p>
+<p>과세표준 10억 원 구간(2026 사업연도부터 세율 20%)인 법인이 한 해 기업업무추진비(접대비)를 5천만 원 쓰는 경우, 기본한도만 비교한 것입니다.</p>
 <div class="tbl"><table>
 <tr><th>구분</th><th>중소기업(유예 적용)</th><th>일반기업</th></tr>
 <tr><td>접대비 기본한도</td><td>3,600만 원</td><td>1,200만 원</td></tr>
 <tr><td>한도 차이</td><td colspan="2" style="text-align:center">2,400만 원</td></tr>
-<tr><td><b>세금 차이</b>(지방소득세 포함)</td><td colspan="2" style="text-align:center"><b>약 502만 원</b></td></tr>
+<tr><td><b>세금 차이</b>(지방소득세 포함)</td><td colspan="2" style="text-align:center"><b>약 528만 원</b></td></tr>
 </table></div>
 <p>이 밖에도 중소기업 특별세액감면·각종 세액공제율·최저한세율 등에서 차이가 납니다.</p>
-<p class="small">※ 가상 사례입니다. 실제 영향은 회사가 받는 감면·공제 항목에 따라 달라집니다(법인세법 제25조④, 제55조①).</p>
+<p class="small">※ 가상 사례입니다. 실제 영향은 회사가 받는 감면·공제 항목에 따라 달라집니다(법인세법 제25조④, 제55조①, 지방소득세 포함 22% 적용).</p>
 
 <h2>4. 이런 점을 꼭 확인하세요</h2>
 <ul>
@@ -124,9 +124,9 @@ f"""<div class="c bg-sunset">{HD()}
 <div class="abs" style="left:60px;right:60px;top:1060px;font-size:32px;font-weight:800;color:#fff">최초 사유 발생 과세연도부터 계산</div>
 {FT(5, True, '조특령 제2조①②')}</div>""",
 f"""<div class="c dk bg-sky">{HD()}
-<div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">접대비 기본한도 (가상·세율 19%)</div><div class="h1" style="font-size:62px;margin-top:6px">유예 차이</div></div>
+<div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#1b5fa8">접대비 기본한도 (가상·세율 20%)</div><div class="h1" style="font-size:62px;margin-top:6px">유예 차이</div></div>
 <div class="eq" style="top:360px"><div class="bx"><small>중소기업</small><b style="font-size:50px">3,600만</b></div><div class="op">vs</div><div class="bx"><small>일반기업</small><b style="font-size:50px">1,200만</b></div></div>
-<div class="total" style="top:610px"><small>세금 차이(지방소득세 포함)</small><b>약 502만 원</b><span>기본한도 차이 2,400만 원 기준</span></div>
+<div class="total" style="top:610px"><small>세금 차이(지방소득세 포함)</small><b>약 528만 원</b><span>기본한도 차이 2,400만 원 기준</span></div>
 <img class="ch" src="ch/smile-calc.svg" style="right:20px;top:880px;width:330px">
 <div class="abs small" style="left:60px;width:640px;top:950px;color:#16213e">연도별 이탈 사유<br><b style="color:#e0463c">표로 정리해 두세요!</b></div>
 {FT(6, True, '법인세법 제25조④·제55조①')}</div>""",
