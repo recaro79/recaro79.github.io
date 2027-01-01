@@ -4,6 +4,7 @@ R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 out=[]
 for f in sorted(glob.glob(R+'/column/[0-9]*-*.html'),key=lambda x:int(os.path.basename(x).split('-')[0])):
   s=open(f,encoding='utf-8').read()
+  if 'content="noindex"' in s: continue
   t=re.search(r'<title>(.*?)</title>',s,re.S);t=html.unescape(t.group(1)).split(' | ')[0].strip() if t else ''
   d=re.search(r'<meta name="description" content="(.*?)"',s);d=html.unescape(d.group(1)) if d else ''
   b=re.search(r'<article.*?</article>',s,re.S);b=b.group(0) if b else s
