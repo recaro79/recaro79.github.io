@@ -53,12 +53,14 @@ BODY = """<p>안녕하세요. 세무법인 인성 남기원 세무사입니다.<
 <tr><td>산출세액</td><td>1억 5,261만 원</td><td><b>7,031만 원</b></td></tr>
 </table></div>
 <p>이 사례에서는 중과 여부에 따라 산출세액이 <b>8,230만 원</b> 차이 납니다.</p>
-<p class="small">※ 가상 사례입니다. 실제로는 비과세·감면, 다른 중과 제외 사유, 보유기간 등을 함께 따져야 합니다.</p>
+<p class="small">※ 가상 사례이며, 제104조⑦의 중과세율(+20%p)이 그대로 적용되는 경우를 기준으로 했습니다. 실제로는 비과세·감면, 다른 중과 제외 사유, 보유기간 등을 함께 따져야 합니다.</p>
+<div class="sum" style="background:#fff7e6;border-color:#f0b429"><div class="t">📢 2027년 양도분 참고</div><p style="margin:6px 0 0">2026.12.22. 개정 소득세법 제104조⑧에 따라, 중과 대상 주택 중 <b>보유기간 등을 고려해 대통령령으로 정하는 주택</b>은 2027년 양도 시 기본세율 <b>+5%p</b>(3주택 이상 등 +10%p), 2028년 양도 시 +10%p(+15%p)만 더합니다. 대상 주택은 시행령으로 정해지므로 <a href="/column/327-multi-home-surcharge-relief-2027.html">칼럼 327</a>을 함께 확인하세요. 공고일 당일 계약으로 중과 자체가 제외되면 이 완화 여부와 관계없이 기본세율이 적용됩니다.</p></div>
 
 <h2>4. 이런 점을 꼭 확인하세요</h2>
 <ul>
 <li><b>계약서 작성일</b>과 <b>계약금이 실제로 들어온 날</b>이 모두 공고일 이전(당일 포함)이어야 합니다. 계약금은 통장 입금 내역으로 남겨 두세요.</li>
 <li>가계약금만 주고받고 계약서는 나중에 쓴 경우처럼 사실관계가 다르면 결론이 달라질 수 있습니다.</li>
+<li>2027·2028년에는 일부 중과 주택의 가산세율이 낮아집니다(소득세법 제104조⑧, <a href="/column/327-multi-home-surcharge-relief-2027.html">칼럼 327</a>).</li>
 <li>조정대상지역 지정·해제 공고일은 국토교통부 공고로 확인합니다. 다주택 중과 전반은 <a href="/column/111-multi-home-surcharge-resumed.html">칼럼 111</a>을 참고하세요.</li>
 </ul>
 
@@ -122,7 +124,7 @@ f"""<div class="c bg-sunset">{HD()}
  <div class="tile t-red"><div class="who">중과 세율</div><div class="amt" style="font-size:54px">+20%p</div></div>
  <div class="tile t-green"><div class="who">제외 세율</div><div class="amt" style="font-size:54px">기본</div></div>
 </div>
-<div class="abs" style="left:60px;right:60px;top:1060px;font-size:32px;font-weight:800;color:#fff">2주택자 기준, 지방소득세 제외</div>
+<div class="abs" style="left:60px;right:60px;top:1060px;font-size:32px;font-weight:800;color:#fff">⑦항 중과 기준 · 2027년 완화는 칼럼 327</div>
 {FT(5, True, '소득세법 제95조②, 제104조⑦')}</div>""",
 f"""<div class="c dk bg-mint">{HD()}
 <div class="abs" style="left:60px;right:60px;top:150px"><div class="kick" style="color:#11684a">양도차익 3억, 10년 보유 2주택 (가상)</div><div class="h1" style="font-size:62px;margin-top:6px">산출세액은?</div></div>
