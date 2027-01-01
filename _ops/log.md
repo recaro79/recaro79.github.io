@@ -517,7 +517,7 @@
 | 상속세 절세 series | 34 |
 | 증여세 절세 series | 35 |
 | 종합소득세 절세 series | 67 |
-| 법인세 절세 series | 35 |
+| 법인세 절세 series | 36 |
 | 부가세·기타 series | 34 |
 | 세법 개정 series | 37 |
 
